@@ -42,12 +42,14 @@ Name = Viper Strike
 Type = POISON
 Category = Physical
 Power = 50
-Accuracy = 70
-TotalPP = 20
+Accuracy = 100
+TotalPP = 5
 Target = NearOther
-FunctionCode = EatTarget
+Priority = 1
+EffectChance = 30
+FunctionCode = FailsIfTargetActedEatTarget
 Flags = Contact,CanProtect,CannotMetronome
-Description = The user lunges at the target with venomous fangs. May consume the target.
+Description = The user waits for movement then strikes out if the opponent attacked. 30% Eat chance.
 #-------------------------------
 [HUNTDOWN]
 Name = Hunt Down
@@ -102,14 +104,13 @@ Description = The user feels the hunger of the countless predators. Restores Hp 
 [UNDERTOW]
 Name = Undertow
 Type = WATER
-Category = Special
-Power = 60
+Category = Status
 Accuracy = 100
 TotalPP = 20
-Target = NearOther
+Target = AllNearOthers
 FunctionCode = TwoTurnAttackInvulnerableUnderwaterEatTarget
 Flags = Contact,CanProtect,CannotMetronome
-Description = Uses control of ocean waves to pull prey down below with them. 
+Description = Uses control of ocean waves to pull all nearby prey down below with them. 
 #-------------------------------
 [TONGUESNARE]
 Name = Tongue Snare
@@ -288,7 +289,7 @@ Category = Physical
 Power = 95
 Accuracy = 90
 TotalPP = 20
-Target = NearOther
+Target = AllNearFoes
 EffectChance = 30
 FunctionCode = EatTargetCockAdditionalEffect
 Flags = Contact,CanProtect,CanMirrorMove
@@ -340,11 +341,23 @@ Category = Special
 Power = 70
 Accuracy = 100
 TotalPP = 15
-Target = NearOther
+Target = AllNearFoes
 FunctionCode = EatTargetAnalAdditionalEffect
 EffectChance = 30
 Flags = Contact,CanProtect,CannotMetronome
 Description = Pulls prey towards their ass. Chance to consume them.
+#-------------------------------
+[SWOOP]
+Name = Swoop
+Type = FLYING
+Category = Physical
+Power = 65
+Accuracy = 100
+TotalPP = 20
+Target = NearOther
+FunctionCode = SwitchOutUserDamagingMoveEatTargetAnal
+Flags = Contact,CanProtect,CanMirrorMove
+Description = Swoops down ass first, catching their prey or retreating after.
 #------------------------------- TAIL MOVES -------------------------------
 [TAILSTRIKE]
 Name = Tail Strike
@@ -390,6 +403,7 @@ Category = Status
 Accuracy = 0
 TotalPP = 20
 Target = NearOther
+Priority = -1
 FunctionCode = EatTarget
 Flags = Contact,CanProtect,CannotMetronome
 Description = The user teleports the target into their stomach. Can't miss.
@@ -398,8 +412,8 @@ Description = The user teleports the target into their stomach. Can't miss.
 Name = Vanishing Act
 Type = DARK
 Category = Status
-Accuracy = 100
-TotalPP = 10
+Accuracy = 85
+TotalPP = 5
 Target = NearOther
 FunctionCode = ResetPreyStatStagesEatTarget
 Flags = Contact,CanProtect,CannotMetronome
@@ -604,7 +618,7 @@ Category = Physical
 Power = 40
 Type = QMARKS
 Target = NearOther
-FunctionCode = CategoryDependsOnHigherDamageIgnoreTargetAbilityUsableIfEaten
+FunctionCode = CategoryDependsOnHigherDamageUsableIfEaten
 Flags = CannnotMetronome
 #-------------------------------
 [MASSAGE]
@@ -617,6 +631,16 @@ Target = NearOther
 FunctionCode = RaiseTargetRandomStat2UsableIfEaten
 Flags = CannotMetronome
 Description = The user struggles lightly to please their pred, sharply raising a random stat.
+#-------------------------------
+[SQUIRM]
+Name = Squirm
+Type = NORMAL
+Category = Status
+Accuracy = 0
+TotalPP = 40
+Target = User
+FunctionCode = DoesNothingUsableIfEaten
+Description = The user squirms around to no effect at all...
 #------------------------------- END OF VORE MOVES -------------------------------
 #------------------------------- FEEDERISM MOVES -------------------------------
 [CALORIEBOMB]
@@ -654,4 +678,17 @@ FunctionCode = LowerTargetAtkSpd1RaiseWeight
 Flags = CanProtect
 EffectChance = 100
 Description = User stuffs target with food, lowering their attack and speed.
+#-------------------------------
+[SWOOP]
+Name = Swoop
+Type = FLYING
+Category = Physical
+Power = 60
+Accuracy = 100
+TotalPP = 15
+Target = AllNearFoes
+FunctionCode = EatTargetAnalAdditionalEffect
+EffectChance = 30
+Flags = Contact,CanProtect,CannotMetronome
+Description = Pulls prey towards their ass. Chance to consume them.
 

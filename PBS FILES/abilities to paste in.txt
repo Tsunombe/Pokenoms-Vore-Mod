@@ -30,7 +30,7 @@ Description = Fire/Ice damage reduced at higher weights.
 #-------------------------------
 [PROTECTIVE]
 Name = Protective
-Description = Lowers damage allies take. Pred ability.
+Description = endoed allies take half damage from attacks.
 #-------------------------------
 [GLITCHY]
 Name = Glitchy
@@ -88,8 +88,8 @@ Description = Moves first after digesting a prey.
 Name = Infernal Innards
 Description = Digestion deals fire damage with chance to burn.
 #-------------------------------
-[MOUTHFUL]
-Name = Mouthful
+[GAPINGMAW]
+Name = Gaping Maw
 Description =  Chance to swallow prey with biting moves.
 #-------------------------------
 [PARTINGGIFT]
@@ -104,8 +104,8 @@ Description =  Poisons Pred when eaten.
 Name = Contortionist
 Description =  Can attack with contact moves while eaten.
 #-------------------------------
-[IMPERVIOUSGUT]
-Name = Impervious Gut
+[IRONSTOMACH]
+Name = Iron Stomach
 Description =  Un-effected by the abilities of things it swallows.
 #-------------------------------
 [STRETCHY]
@@ -195,7 +195,7 @@ Description =  Burps up and equips items of prey on eating them.
 #-------------------------------
 [SELFPRESERVATION]
 Name = Self Preservation
-Description =  Digests an endoed ally to save themself when low hp.
+Description =  Digests an eaten ally to save itself when low hp.
 #-------------------------------
 [BURNOUT]
 Name = Burnout
@@ -228,3 +228,15 @@ Description = Eats their pred on being spit up.
 [MERCIFUL]
 Name = Merciful
 Description = Stomach acids cannot faint a prey.
+#-------------------------------
+[HYPNOTICGAZE]
+Name = Hypnotic Gaze
+Description = Chance to change foe's ability to Gutslut.
+#-------------------------------
+[RUMINATE]
+Name = Ruminate
+Description = More digestion damage to prey every turn.
+#-------------------------------
+[BREEZYBELCH]
+Name = Breezy Belch
+Description =  Sets up tailwind after digestion.
