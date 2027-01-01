@@ -1,0 +1,36 @@
+#-------------------------------
+[NAUSEAHERB]
+Name = Nausea Herb
+NamePlural = Nausea Herbs
+Pocket = 1
+Price = 4000
+BPPrice = 15
+Flags = Fling_10
+Description = An item to be held by a Pred. It cures their nausea from having their prey escape 1 time.
+#-------------------------------
+[COTONBERRY]
+Name = Coton Berry
+NamePlural = Coton Berries
+Pocket = 5
+Price = 20
+Flags = Berry,Fling_10,NaturalGift_POISON_100
+Description = Causes a pokemon to throw up. Causes predator to throw them up if held.
+#-------------------------------
+[CHOKER]
+Name = Choker
+NamePlural = Chokers
+Pocket = 1
+Price = 3000
+SellPrice = 2000
+BPPrice = 25
+Flags = Fling_60
+Description = Damages prey upon ingestion or being spit out.
+#-------------------------------
+[PREDBALL]
+Name = Pred Ball
+NamePlural = Pred Balls
+Pocket = 3
+Price = 800
+BattleUse = OnFoe
+Flags = PokeBall
+Description = A ball that excels at catching pred Pokémon.
